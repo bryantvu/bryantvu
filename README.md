@@ -23,17 +23,6 @@ As the **Sole Software Engineer & IoT Lead at Loadstar Sensors**, I architected 
 
 ---
 
-### 📈 GitHub Stats & Activity
-
-*My profile activity includes anonymized private contributions representing production infrastructure, enterprise applications, and cloud-connected hardware systems.*
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=bryantvu&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" alt="Bryant's GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryantvu&layout=compact&theme=dark&hide_border=true&langs_count=6" height="150" alt="Top Languages" />
-</p>
-
----
-
 ### 📬 Connect with Me
 
 * **LinkedIn:** [linkedin.com/in/bryant-vu-dev](https://www.linkedin.com/in/bryant-vu-dev/)
